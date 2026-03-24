@@ -1,0 +1,11 @@
+﻿langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langchain-core
+faiss-cpu
+sentence-transformers
+
+# NOTE FOR WINDOWS USERS: 
+# To avoid C++ build errors, install llama-cpp-python using the pre-built wheel:
+# pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu

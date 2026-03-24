@@ -1,0 +1,14 @@
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore heavy AI models
+models/
+*.gguf
+
+# Ignore vector database
+faiss_index/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
